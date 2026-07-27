@@ -1,0 +1,7 @@
+SetEnv CHATGPT_API_KEYs "sk-proj-7PUbxZvHGIoF..."
+SetEnv GEMINI_API_KEY "AIza..."
+SetEnv AWS_ACCESS_KEY "AKIA..."
+SetEnv AWS_SECRET_KEY "W3ii5..."
+SetEnv DEEPGRAM_API_KEY "fa56b..."
+SetEnv SPEECHACE_API_KEY "DRtgDh..."
+SetEnv HEYGEN_API_KEY "MDc1O..."
